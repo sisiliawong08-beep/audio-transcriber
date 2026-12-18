@@ -1,0 +1,1 @@
+ Hello. Welcome to my Python text to Speech Project. Today, we are converting text into an MP3 audio file. Thank you for listening.
