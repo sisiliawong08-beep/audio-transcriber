@@ -2,6 +2,7 @@
 import streamlit as st
 import openai-whisper
 import tempfile
+import os
 
 st.set_page_config(
     page_title="Audio Transcriber",
