@@ -1,6 +1,6 @@
 
 import streamlit as st
-import openai-whisper
+import whisper
 import tempfile
 import os
 
